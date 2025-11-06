@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
 
-	<property name="LOGS" value="/log" />
+	<property name="LOGS" value="/var/log/inventory_migration/migration.log" />
 	<include
 		resource="org/springframework/boot/logging/logback/defaults.xml" />
 
@@ -38,7 +38,6 @@
 	<!-- LOG everything at INFO level -->
 	<root level="debug">
 		<appender-ref ref="RollingFile" />
-		<appender-ref ref="Console" />
 	</root>
 
 	<logger name="net.sf.jasperreports.engine" level="debug"

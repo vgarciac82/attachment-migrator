@@ -8,18 +8,18 @@ import jakarta.annotation.PostConstruct;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 
-//@Component
-//@RequiredArgsConstructor
+@Component
+@RequiredArgsConstructor
 @Slf4j
 public class MigrationRunner {
 
-//	private final AttachmentMigratorService migratorService;
+	private final AttachmentMigratorService migratorService;
 
 	@PostConstruct
 	public void runMigration() {
 		try {
 			log.info("Iniciando migración de attachments...");
-//			migratorService.migrateAll();
+			migratorService.migrateAll();
 			log.info("Migración finalizada.");
 		} catch (Exception e) {
 			log.error("Error durante la migración: ", e);
